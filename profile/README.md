@@ -16,10 +16,10 @@
 ## Featured products
 
 <p align="center">
-  <a href="https://github.com/theGeekist/garmin-mcp-distribution"><img src="https://raw.githubusercontent.com/theGeekist/garmin-mcp-distribution/main/assets/banner.png" width="100%" alt="Garmin by geekist.co — Talk to your Garmin data." /></a>
+  <a href="https://garmin.geekist.co/"><img src="https://raw.githubusercontent.com/theGeekist/garmin-mcp-distribution/main/assets/banner.png" width="100%" alt="Garmin by geekist.co — Talk to your Garmin data." /></a>
 </p>
 
-### Garmin by geekist.co
+### [Garmin by geekist.co](https://garmin.geekist.co/)
 
 **Your fitness data, in conversation.**
 
@@ -37,7 +37,7 @@ Explore your Garmin Connect activities with AI. Compare running trends, analyse 
   <a href="https://github.com/theGeekist/skills"><img src="https://raw.githubusercontent.com/theGeekist/skills/main/assets/branding/readme-banner.png" width="100%" alt="Geekist Skills — 40 skills for clearer agent prose. A shared language for AI-assisted work." /></a>
 </p>
 
-### Geekist Skills
+### [Geekist Skills](https://github.com/theGeekist/skills)
 
 **Give AI agents a shared language for your project.**
 
@@ -58,7 +58,7 @@ npx skills@latest add theGeekist/skills
   <a href="https://github.com/theGeekist/skeletor"><img src="https://raw.githubusercontent.com/theGeekist/skeletor/main/assets/banner.png" width="100%" alt="Skeletor — Project scaffolding, reimagined. Turn working code into reusable project skeletons." /></a>
 </p>
 
-### Skeletor
+### [Skeletor](https://github.com/theGeekist/skeletor)
 
 **Turn working code into reusable project skeletons.**
 
