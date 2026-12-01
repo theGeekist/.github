@@ -1,13 +1,16 @@
-<h1 align="center">Geekist</h1>
+<h1 align="center">
+  <a href="https://geekist.co/"><img src="https://raw.githubusercontent.com/theGeekist/.github/main/profile/assets/masthead.png" alt="Geekist" width="100%" /></a>
+</h1>
+
 <p align="center"><strong>The freedom to geek out on anything.</strong></p>
 <p align="center">
   Independent software, engineering research and experiments.<br/>
   Built around curiosity, tested in practice, shared when useful.
 </p>
 <p align="center">
-  <a href="https://geekist.co/">Website</a> ·
-  <a href="https://github.com/pipewrk">Founder</a> ·
-  <a href="https://geekist.co/subscribe">Subscribe</a>
+  <a href="https://geekist.co/"><img src="https://img.shields.io/badge/Website-geekist.co-FFDE59?style=for-the-badge&amp;labelColor=161616" alt="Website — geekist.co" /></a>
+  <a href="https://github.com/pipewrk"><img src="https://img.shields.io/badge/Founder-pipewrk-FFDE59?style=for-the-badge&amp;labelColor=161616&amp;logo=github&amp;logoColor=FFDE59" alt="Founder — pipewrk" /></a>
+  <a href="https://geekist.co/subscribe"><img src="https://img.shields.io/badge/Subscribe-newsletter-FFDE59?style=for-the-badge&amp;labelColor=161616" alt="Subscribe to the Geekist newsletter" /></a>
 </p>
 
 ## Products & tools
