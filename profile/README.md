@@ -110,7 +110,7 @@ flowchart LR
 
 <table>
   <tr>
-    <td width="220" valign="top"><a href="https://geekist.co/nginx-by-example"><img src="https://img.geekist.co/wp-content/uploads/1746074660-800x613.png" alt="NGINX by Example Vol 1 book cover" width="210" /></a></td>
+    <td width="220" valign="top"><a href="https://geekist.co/nginx-by-example"><img src="https://img.geekist.co/wp-content/uploads/1746074660.avif" alt="NGINX by Example Vol 1 book cover" width="210" /></a></td>
     <td valign="top">
       <h3><a href="https://geekist.co/nginx-by-example">NGINX by Example · Vol 1</a></h3>
       <p><strong>The book explains. The repo runs.</strong></p>
