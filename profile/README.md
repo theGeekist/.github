@@ -70,14 +70,58 @@ A fast Rust scaffolding tool. Snapshot existing project structures as YAML, refi
   <a href="https://crates.io/crates/skeletor"><img src="https://img.shields.io/badge/Crates.io-30363D?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Skeletor on Crates.io" /></a>
 </p>
 
-## More tools & engineering foundations
+## Engineering & research
 
-| Project | What it explores |
-| --- | --- |
-| [Geekist Stars](https://github.com/theGeekist/stars) | Local-first software discovery with evidence: curated GitHub collections, repository metadata and model-backed evaluation. |
-| [NGINX by Example](https://github.com/theGeekist/nginx-by-example) | Practical, tested configurations for real-world NGINX deployments. [Book & documentation](https://geekist.co/nginx-by-example) |
-| [llm-core](https://github.com/theGeekist/llm-core) | Composable TypeScript foundations for LLM workflows and provider-independent adapters. [Documentation](https://llm-core.geekist.co) |
-| [WPKernel](https://github.com/wpkernel/wpkernel) | A related WordPress framework for schema-driven resources and deterministic code generation. [Documentation](https://wpkernel.dev) |
+### [Geekist Stars](https://github.com/theGeekist/stars)
+
+**Your stars are just the beginning.**
+
+Turn software discovery into a searchable, local-first knowledge base. Collect GitHub Stars and Lists, enrich repositories, explore resources mentioned in collections and retain the source context behind discoveries.
+
+<p>
+  <a href="https://github.com/theGeekist/stars"><img src="https://img.shields.io/badge/Explore%20Stars-62429C?style=for-the-badge&amp;logo=github" alt="Explore Geekist Stars" /></a>
+  <a href="https://geekist.co/lists/"><img src="https://img.shields.io/badge/See%20it%20in%20use-30363D?style=for-the-badge" alt="Explore Geeky's Lists" /></a>
+</p>
+
+### [Pipeline v2](https://github.com/wpkernel/wpkernel/tree/main/packages/pipeline)
+
+**Concurrency without shared mutable state.**
+
+A framework-agnostic TypeScript runtime for immutable dataflow graphs. Nodes receive declared inputs and predecessor outputs; independent work can execute concurrently. Canonical effect ordering and compensation are separated from wall-clock settlement. The runtime is process-local, not a distributed workflow engine.
+
+```mermaid
+flowchart LR
+    A["Declared inputs"] --> B["Independent node A"]
+    A --> C["Independent node B"]
+    B --> D["Explicit join"]
+    C --> D
+    D --> E["Output"]
+```
+
+<p>
+  <a href="https://github.com/wpkernel/wpkernel/tree/main/packages/pipeline"><img src="https://img.shields.io/badge/Pipeline%20v2-30363D?style=for-the-badge&amp;logo=github" alt="Pipeline v2 source" /></a>
+  <a href="https://github.com/wpkernel/wpkernel/blob/main/docs/packages/pipeline/architecture.md"><img src="https://img.shields.io/badge/Architecture-30363D?style=for-the-badge" alt="Pipeline architecture" /></a>
+  <a href="https://wpkernel.dev/"><img src="https://img.shields.io/badge/WPKernel-30363D?style=for-the-badge" alt="WPKernel framework" /></a>
+</p>
+
+---
+
+## On the bookshelf
+
+<table>
+  <tr>
+    <td width="220" valign="top"><a href="https://geekist.co/nginx-by-example"><img src="https://img.geekist.co/wp-content/uploads/1746074660-800x613.png" alt="NGINX by Example Vol 1 book cover" width="210" /></a></td>
+    <td valign="top">
+      <h3><a href="https://geekist.co/nginx-by-example">NGINX by Example · Vol 1</a></h3>
+      <p><strong>The book explains. The repo runs.</strong></p>
+      <p>A field manual for practical NGINX deployments, with a companion repository of configurations and Bun tests that exercise real HTTP behaviour in Docker. Explore release strategies, API gateways, caching and more.</p>
+      <p>
+        <a href="https://geekist.co/nginx-by-example"><img src="https://img.shields.io/badge/Explore%20the%20book-397A13?style=for-the-badge" alt="Explore NGINX by Example" /></a>
+        <a href="https://github.com/theGeekist/nginx-by-example"><img src="https://img.shields.io/badge/Configs%20%26%20tests-30363D?style=for-the-badge&amp;logo=github" alt="Companion configurations and tests" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## From the Geekery
 
@@ -122,25 +166,34 @@ Recent technical writing from Geekist — experiments, engineering decisions and
 
 ## Beyond the repositories
 
-Geekist is where independent software, research and curiosity meet. There is a person behind the projects, and rather more to the Geekery than code.
+<p align="center">
+  <a href="https://geekist.co/about/"><img src="https://img.geekist.co/wp-content/uploads/2026/11/about-video-still.jpg" alt="A desk with books, coffee and a computer in warm lamplight — About Geekist" width="100%" /></a>
+</p>
 
-### [About Geekist](https://geekist.co/about/)
+### [A little more Geekist](https://geekist.co/about/)
 
-The studio, the rabbit holes and why we make things. Explore the wider world of Geekist, from technology and research to food and creative writing.
+The code is only one part of the story. Geekist is a home for curiosity across software, writing, music and food — and the unexpected connections between them.
 
-  <a href="https://geekist.co/about/"><img src="https://img.shields.io/badge/Geekist-Our%20story-FFDE59?style=for-the-badge&amp;labelColor=161616" alt="About Geekist" /></a>
-
-### [WriteWithJ](https://writewithj.com/)
-
-Engineering expertise meets the written word. Explore the professional portfolio, technical writing and editorial work behind the ideas.
-
-  <a href="https://writewithj.com/"><img src="https://img.shields.io/badge/WriteWithJ-Portfolio-FFDE59?style=for-the-badge&amp;labelColor=161616" alt="WriteWithJ professional portfolio" /></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://geekist.co/about/">Geekist.co</a></h3>
+      <p>Meet the studio, explore the rabbit holes and see what happens when curiosity refuses to stay inside a discipline.</p>
+      <a href="https://geekist.co/about/"><img src="https://img.shields.io/badge/Our%20story-FFDE59?style=for-the-badge" alt="About Geekist" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://writewithj.com/">WriteWithJ</a></h3>
+      <p>Technical writing, engineering perspectives and professional editorial work. A separate portfolio for the craft of explaining things well.</p>
+      <a href="https://writewithj.com/"><img src="https://img.shields.io/badge/Explore%20the%20portfolio-FFDE59?style=for-the-badge" alt="WriteWithJ portfolio" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<p align="center">
-  <strong>Have something interesting to build, explore or write about?</strong>
-</p>
+<h2 align="center">Good ideas usually start with a conversation.</h2>
+
+<p align="center">Building something interesting? Researching a difficult problem?<br/>Or simply want to talk shop?</p>
 
 <p align="center">
   <a href="https://meetme.geekist.co/"><img src="https://img.shields.io/badge/Meet%20me-Book%20a%20chat-FFDE59?style=for-the-badge&amp;labelColor=161616&amp;logo=caldotcom&amp;logoColor=FFDE59" alt="Book a conversation" /></a>
