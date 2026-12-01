@@ -14,21 +14,19 @@
 
 ### [Garmin by geekist.co](https://garmin.geekist.co/)
 
-<a href="https://garmin.geekist.co/"><img align="right" width="96" src="https://raw.githubusercontent.com/theGeekist/garmin-mcp-distribution/HEAD/assets/garmin-mcp-product-logo.png" alt="Garmin by geekist.co product logo"></a>
-
-**Your fitness data, in conversation.**
+<p align="center">
+  <a href="https://github.com/theGeekist/garmin-mcp-distribution"><img src="https://raw.githubusercontent.com/theGeekist/garmin-mcp-distribution/main/assets/banner.png" width="100%" alt="Garmin by geekist.co — Talk to your Garmin data." /></a>
+</p>
 
 Explore Garmin Connect activities with your AI assistant, compare running trends, analyse individual laps and plan workouts. A free, independently operated hosted MCP service with client packages for six AI environments.
 
 [Try the service](https://garmin.geekist.co/) · [Client packages & setup](https://github.com/theGeekist/garmin-mcp-distribution) · [Glama listing](https://glama.ai/mcp/connectors/io.github.theGeekist/garmin-mcp)
 
-<br clear="all"/>
-
 ### [Geekist Skills](https://github.com/theGeekist/skills)
 
-<a href="https://github.com/theGeekist/skills"><img src="https://raw.githubusercontent.com/theGeekist/skills/HEAD/assets/branding/readme-banner.svg" width="640" alt="Geekist Skills: clear agent prose, consistent project meaning"></a>
-
-**Give AI agents a shared language for your project.**
+<p align="center">
+  <a href="https://github.com/theGeekist/skills"><img src="https://raw.githubusercontent.com/theGeekist/skills/main/assets/branding/readme-banner.png" width="100%" alt="Geekist Skills — 40 skills for clearer agent prose. A shared language for AI-assisted work." /></a>
+</p>
 
 40 independently usable skills: 13 Geekist-authored and 27 attributed. Keep domain terms, implementation decisions and product facts consistent across engineering, documentation and customer-facing work.
 
@@ -38,23 +36,21 @@ npx skills@latest add theGeekist/skills
 
 [Explore the skills](https://github.com/theGeekist/skills) · [Releases](https://github.com/theGeekist/skills/releases)
 
-### [Geekist Stars](https://github.com/theGeekist/stars)
+### [Skeletor](https://github.com/theGeekist/skeletor)
 
-<a href="https://github.com/theGeekist/stars"><img align="right" width="96" src="https://raw.githubusercontent.com/theGeekist/stars/HEAD/logo.jpg" alt="Geekist Stars logo"></a>
+<p align="center">
+  <a href="https://github.com/theGeekist/skeletor"><img src="https://raw.githubusercontent.com/theGeekist/skeletor/main/assets/banner.png" width="100%" alt="Skeletor — Project scaffolding, reimagined. Turn working code into reusable project skeletons." /></a>
+</p>
 
-**Software discovery with evidence.**
+A fast Rust scaffolding tool. Capture existing project structures as reusable YAML templates, refine them and generate files and directories with their contents.
 
-A Bun and TypeScript toolkit for collecting GitHub Stars and Lists into SQLite, discovering resources across curated collections, enriching repository metadata and evaluating projects against explicit criteria. Local-first, with configurable model-backed research.
+[Source & quickstart](https://github.com/theGeekist/skeletor) · [Crates.io](https://crates.io/crates/skeletor)
 
-[Source & documentation](https://github.com/theGeekist/stars) · [Explore Geekist](https://geekist.co/)
-
-<br clear="all"/>
-
-## Engineering foundations
+## More tools & engineering foundations
 
 | Project | What it explores |
 | --- | --- |
-| [Skeletor](https://github.com/theGeekist/skeletor) | Reproducible project scaffolding and directory snapshots in Rust. [Crates.io](https://crates.io/crates/skeletor) |
+| [Geekist Stars](https://github.com/theGeekist/stars) | Local-first software discovery with evidence: curated GitHub collections, repository metadata and model-backed evaluation. |
 | [NGINX by Example](https://github.com/theGeekist/nginx-by-example) | Practical, tested configurations for real-world NGINX deployments. [Book & documentation](https://geekist.co/nginx-by-example) |
 | [llm-core](https://github.com/theGeekist/llm-core) | Composable TypeScript foundations for LLM workflows and provider-independent adapters. [Documentation](https://llm-core.geekist.co) |
 | [WPKernel](https://github.com/wpkernel/wpkernel) | A related WordPress framework for schema-driven resources and deterministic code generation. [Documentation](https://wpkernel.dev) |
